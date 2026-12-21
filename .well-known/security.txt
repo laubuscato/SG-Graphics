@@ -1,0 +1,4 @@
+Contact: mailto:info@sg-graphics.com
+Expires: 2027-12-19T00:00:00Z
+Preferred-Languages: es, ca, en, fr
+Canonical: https://www.sg-graphics.com/.well-known/security.txt
